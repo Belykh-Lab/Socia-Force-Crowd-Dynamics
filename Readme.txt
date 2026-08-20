@@ -1,6 +1,7 @@
 waterfall_plot.ipynb
 1. time series for Fig. 2, 3, 4
 2. water fall plots, Fig. 5 BC
+3. raster plot - Fig. 4BD and some figures in the Supplements
 
 mcrobie_plus.ipynb
 1. McRobie curve - Fig. 5A
