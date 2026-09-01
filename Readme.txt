@@ -1,13 +1,14 @@
 waterfall_plot.ipynb
-1. time series for Fig. 2, 3, 4
+1. time series: Fig. 2CD, 3CD, 4AC, and Fig. S1AB, S2AB, S3
 2. water fall plots, Fig. 5 BC
-3. raster plot - Fig. 4BD and some figures in the Supplements
+3. raster plot - Fig. 4BD and Fig. S1CD, S2CD
 
 mcrobie_plus.ipynb
 1. McRobie curve - Fig. 5A
+2. effective damping - Fig. S6
 
 sfd_compile_violin-clean.ipynb
-1. violin plots - Fig. 2AB, 3AB
+1. violin plots - Fig. 2AB, 3AB and Fig. S4, S5
 
 plot_bridges_copy1.ipynb
 1. Congestion plots - Fig. 6AD
